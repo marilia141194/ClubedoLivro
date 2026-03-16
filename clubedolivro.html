@@ -1,0 +1,135 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Clube do Livro</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>Clube do Livro</h1>
+
+        <nav>
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#livros">Livros</a></li>
+                <li><a href="#como-participar">Como participar</a></li>
+                <li><a href="#inscreva-se">Inscreva-se</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <article id="inicio">
+            <h2>Bem-vindo ao Clube do Livro</h2>
+
+            <p>
+                O Clube do Livro é um espaço para pessoas que amam leitura e gostam
+                de compartilhar ideias, opiniões e experiências literárias.
+            </p>
+
+            <p>
+                Nosso objetivo é incentivar o hábito da leitura e promover encontros
+                para discussões sobre obras clássicas e contemporâneas.
+            </p>
+        </article>
+
+        <article id="livros">
+            <h2>Livros já lidos no clube</h2>
+
+            <ul>
+                <li>Dom Casmurro</li>
+                <li>O Pequeno Príncipe</li>
+                <li>1984</li>
+                <li>Capitães da Areia</li>
+                <li>Torto Arado</li>
+                <li>Vidas Secas</li>
+                <li>Quarto de Despejo</li>
+            </ul>
+        </article>
+
+        <article id="como-participar">
+            <h2>Como participar do clube</h2>
+
+            <ol>
+                <li>Preencha o formulário abaixo para participar do grupo.</li>
+                <li>Participe da escolha do próximo livro.</li>
+                <li>Realize a leitura do livro escolhido dentro do prazo.</li>
+                <li>Participe do nosso encontro mensal.</li>
+                <li>Compartilhe sua opinião com o grupo.</li>
+            </ol>
+
+            <img src="https://f.i.uol.com.br/fotografia/2025/05/20/1747781253682d0685c296c_1747781253_3x2_rt.jpg"
+                 alt="Imagem de livros brasileiros diversos"
+                 width="500">
+        </article>
+
+        <article id="inscreva-se">
+            <h2>Formulário de Inscrição</h2>
+
+            <form id="formulario">
+                <p>
+                    <label>Nome:</label><br>
+                    <input type="text" name="nome">
+                </p>
+
+                <p>
+                    <label>E-mail:</label><br>
+                    <input type="email" name="email">
+                </p>
+
+                <p>
+                    <label>Gênero:</label><br>
+                    <input type="radio" name="genero" value="feminino"> Feminino
+                    <input type="radio" name="genero" value="masculino"> Masculino
+                    <input type="radio" name="genero" value="naobinario"> Não-binário
+                </p>
+
+                <p>
+                    <label>Interesses:</label><br>
+                    <input type="checkbox" name="interesse" value="romance"> Romance<br>
+                    <input type="checkbox" name="interesse" value="ficcao"> Ficção<br>
+                    <input type="checkbox" name="interesse" value="classicos"> Clássicos<br>
+                </p>
+
+                <p>
+                    <label>Gênero preferido:</label><br>
+                    <select name="livro">
+                        <option>Romance</option>
+                        <option>Ficção Científica</option>
+                        <option>Fantasia</option>
+                        <option>Clássicos</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label>Se quiser, deixe uma mensagem:</label><br>
+                    <textarea name="mensagem" rows="6" cols="40"></textarea>
+                </p>
+
+                <p>
+                    <input type="submit" value="Enviar">
+                </p>
+            </form>
+        </article>
+
+    </main>
+
+    <footer>
+        <p><em>Escrito por Clube do Livro.</em></p>
+
+        <address>
+            <em>
+                Rua das Letras, 123<br>
+                Centro, Campinas - SP<br>
+                Brasil
+            </em>
+        </address>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

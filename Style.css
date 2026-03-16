@@ -1,0 +1,62 @@
+﻿body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url("https://images.unsplash.com/photo-1512820790803-83ca734da794");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+    padding-top: 20px;
+}
+
+ul, ol {
+    list-style-position: inside;
+    padding-left: 0;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    text-align: center;
+    padding: 0;
+}
+
+nav li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+article {
+    background-color: rgba(255, 255, 255, 0.88);
+    width: 70%;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+form {
+    text-align: center;
+}
+
+input, select, textarea {
+    padding: 5px;
+    margin-top: 5px;
+}
+
+footer {
+    text-align: center;
+    color: white;
+    margin: 30px 0;
+}
